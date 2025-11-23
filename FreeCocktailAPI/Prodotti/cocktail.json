@@ -1,0 +1,424 @@
+{
+  "menu_cocktail": [
+    {
+      "id": 1,
+      "nome": "Negroni",
+      "descrizione": "Un classico aperitivo italiano, amaro e deciso. Bilanciato ed elegante.",
+      "categoria": "Pre-Dinner",
+      "ingredienti": ["Gin", "Campari", "Vermouth Rosso", "Scorza d'arancia"],
+      "ricetta": [
+        { "dose": "30ml", "ingrediente": "Gin" },
+        { "dose": "30ml", "ingrediente": "Campari" },
+        { "dose": "30ml", "ingrediente": "Vermouth Rosso" },
+        { "dose": "1", "ingrediente": "Scorza d'arancia" }
+      ],
+      "prezzo": 8.00,
+      "valuta": "EUR",
+      "immagine": "../images/negroni.jpg",
+      "recensione": { "voto": 4.8, "commento": "Perfetto per l'aperitivo." },
+      "alcolico": true
+    },
+    {
+      "id": 2,
+      "nome": "Mojito",
+      "descrizione": "Cocktail cubano rinfrescante con un mix di dolcezza, agrumi e menta.",
+      "categoria": "Long Drink",
+      "ingredienti": ["Rum Bianco", "Lime", "Zucchero di canna", "Menta", "Soda"],
+      "ricetta": [
+        { "dose": "50ml", "ingrediente": "Rum Bianco" },
+        { "dose": "metà", "ingrediente": "Lime" },
+        { "dose": "2 cucchiaini", "ingrediente": "Zucchero di canna" },
+        { "dose": "q.b.", "ingrediente": "Menta" },
+        { "dose": "top", "ingrediente": "Soda" }
+      ],
+      "prezzo": 10.00,
+      "valuta": "EUR",
+      "immagine": "../images/mojito.jpg",
+      "recensione": { "voto": 4.5, "commento": "Molto fresco, ottima menta." },
+      "alcolico": true
+    },
+    {
+      "id": 3,
+      "nome": "Old Fashioned",
+      "descrizione": "Un cocktail senza tempo a base di whiskey per veri intenditori.",
+      "categoria": "Pre-Dinner",
+      "ingredienti": ["Bourbon", "Zucchero", "Angostura Bitters", "Acqua"],
+      "ricetta": [
+        { "dose": "45ml", "ingrediente": "Bourbon" },
+        { "dose": "1 zolletta", "ingrediente": "Zucchero" },
+        { "dose": "2 gocce", "ingrediente": "Angostura Bitters" },
+        { "dose": "splash", "ingrediente": "Acqua" }
+      ],
+      "prezzo": 12.00,
+      "valuta": "EUR",
+      "immagine": "../images/oldFashioned.jpg",
+      "recensione": { "voto": 4.9, "commento": "Intenso e preparato con cura." },
+      "alcolico": true
+    },
+    {
+      "id": 4,
+      "nome": "Margarita",
+      "descrizione": "Il drink messicano per eccellenza, acido e salato al punto giusto.",
+      "categoria": "Pre-Dinner",
+      "ingredienti": ["Tequila Blanco", "Triple Sec", "Succo di Lime", "Sale"],
+      "ricetta": [
+        { "dose": "50ml", "ingrediente": "Tequila Blanco" },
+        { "dose": "20ml", "ingrediente": "Triple Sec" },
+        { "dose": "15ml", "ingrediente": "Succo di Lime" },
+        { "dose": "crusta", "ingrediente": "Sale" }
+      ],
+      "prezzo": 9.50,
+      "valuta": "EUR",
+      "immagine": "../images/margarita.jpg",
+      "recensione": { "voto": 4.6, "commento": "Equilibrio perfetto tra tequila e lime." },
+      "alcolico": true
+    },
+    {
+      "id": 5,
+      "nome": "Martini Dry",
+      "descrizione": "L'icona dell'eleganza. Secco, cristallino e potente.",
+      "categoria": "Pre-Dinner",
+      "ingredienti": ["Gin", "Vermouth Dry", "Oliva o scorza di limone"],
+      "ricetta": [
+        { "dose": "60ml", "ingrediente": "Gin" },
+        { "dose": "10ml", "ingrediente": "Vermouth Dry" },
+        { "dose": "1", "ingrediente": "Oliva o scorza di limone" }
+      ],
+      "prezzo": 11.00,
+      "valuta": "EUR",
+      "immagine": "../images/martiniDry.jpg",
+      "recensione": { "voto": 4.7, "commento": "Molto forte, servito nella coppa giusta." },
+      "alcolico": true
+    },
+    {
+      "id": 6,
+      "nome": "Spritz Aperol",
+      "descrizione": "Il re dell'aperitivo veneto, leggero e frizzante.",
+      "categoria": "Pre-Dinner",
+      "ingredienti": ["Prosecco", "Aperol", "Soda", "Arancia"],
+      "ricetta": [
+        { "dose": "90ml", "ingrediente": "Prosecco" },
+        { "dose": "60ml", "ingrediente": "Aperol" },
+        { "dose": "splash", "ingrediente": "Soda" },
+        { "dose": "1 fetta", "ingrediente": "Arancia" }
+      ],
+      "prezzo": 6.50,
+      "valuta": "EUR",
+      "immagine": "../images/aperolSpritz.jpg",
+      "recensione": { "voto": 4.4, "commento": "Classico e dissetante." },
+      "alcolico": true
+    },
+    {
+      "id": 7,
+      "nome": "Moscow Mule",
+      "descrizione": "Speziato e rinfrescante, servito nella tipica tazza di rame.",
+      "categoria": "Long Drink",
+      "ingredienti": ["Vodka", "Ginger Beer", "Succo di Lime", "Zenzero"],
+      "ricetta": [
+        { "dose": "45ml", "ingrediente": "Vodka" },
+        { "dose": "120ml", "ingrediente": "Ginger Beer" },
+        { "dose": "10ml", "ingrediente": "Succo di Lime" },
+        { "dose": "1 fetta", "ingrediente": "Zenzero" }
+      ],
+      "prezzo": 9.00,
+      "valuta": "EUR",
+      "immagine": "../images/moscowMule.jpg",
+      "recensione": { "voto": 4.3, "commento": "Lo zenzero si sente molto, ottimo." },
+      "alcolico": true
+    },
+    {
+      "id": 8,
+      "nome": "Cosmopolitan",
+      "descrizione": "Sofisticato e fruttato, reso celebre dalla cultura pop.",
+      "categoria": "Pre-Dinner",
+      "ingredienti": ["Vodka Citron", "Cointreau", "Succo di Lime", "Succo di mirtillo"],
+      "ricetta": [
+        { "dose": "40ml", "ingrediente": "Vodka Citron" },
+        { "dose": "15ml", "ingrediente": "Cointreau" },
+        { "dose": "15ml", "ingrediente": "Succo di Lime" },
+        { "dose": "30ml", "ingrediente": "Succo di mirtillo" }
+      ],
+      "prezzo": 10.00,
+      "valuta": "EUR",
+      "immagine": "../images/cosmopolitan.jpg",
+      "recensione": { "voto": 4.2, "commento": "Dolce ma non stucchevole." },
+      "alcolico": true
+    },
+    {
+      "id": 9,
+      "nome": "Daiquiri",
+      "descrizione": "Un sour essenziale a base di rum. Semplice ma difficile da perfezionare.",
+      "categoria": "Pre-Dinner",
+      "ingredienti": ["Rum Bianco", "Succo di Lime", "Zucchero"],
+      "ricetta": [
+        { "dose": "60ml", "ingrediente": "Rum Bianco" },
+        { "dose": "20ml", "ingrediente": "Succo di Lime" },
+        { "dose": "2 cucchiaini", "ingrediente": "Zucchero" }
+      ],
+      "prezzo": 8.50,
+      "valuta": "EUR",
+      "immagine": "../images/daiquiri.jpg",
+      "recensione": { "voto": 4.5, "commento": "Acidità perfetta." },
+      "alcolico": true
+    },
+    {
+      "id": 10,
+      "nome": "Manhattan",
+      "descrizione": "Un classico di New York, dolce e robusto.",
+      "categoria": "Pre-Dinner",
+      "ingredienti": ["Rye Whiskey", "Vermouth Rosso", "Angostura Bitters", "Ciliegia al Maraschino"],
+      "ricetta": [
+        { "dose": "50ml", "ingrediente": "Rye Whiskey" },
+        { "dose": "20ml", "ingrediente": "Vermouth Rosso" },
+        { "dose": "2 gocce", "ingrediente": "Angostura Bitters" },
+        { "dose": "1", "ingrediente": "Ciliegia al Maraschino" }
+      ],
+      "prezzo": 11.50,
+      "valuta": "EUR",
+      "immagine": "../images/manhattan.jpg",
+      "recensione": { "voto": 4.8, "commento": "Un drink da meditazione." },
+      "alcolico": true
+    },
+    {
+      "id": 11,
+      "nome": "Mai Tai",
+      "descrizione": "Il re dei cocktail Tiki. Complesso, esotico e molto alcolico.",
+      "categoria": "Long Drink",
+      "ingredienti": ["Rum Scuro", "Rum Chiaro", "Orange Curacao", "Sciroppo di orzata", "Lime"],
+      "ricetta": [
+        { "dose": "40ml", "ingrediente": "Rum Scuro" },
+        { "dose": "20ml", "ingrediente": "Rum Chiaro" },
+        { "dose": "15ml", "ingrediente": "Orange Curacao" },
+        { "dose": "10ml", "ingrediente": "Sciroppo di orzata" },
+        { "dose": "q.b.", "ingrediente": "Lime" }
+      ],
+      "prezzo": 13.00,
+      "valuta": "EUR",
+      "immagine": "../images/maiTai.jpg",
+      "recensione": { "voto": 4.6, "commento": "Ti porta ai tropici col primo sorso." },
+      "alcolico": true
+    },
+    {
+      "id": 12,
+      "nome": "Espresso Martini",
+      "descrizione": "La carica del caffè unita alla vodka per un dopocena energico.",
+      "categoria": "After Dinner",
+      "ingredienti": ["Vodka", "Kahlúa", "Sciroppo di zucchero", "Espresso"],
+      "ricetta": [
+        { "dose": "50ml", "ingrediente": "Vodka" },
+        { "dose": "30ml", "ingrediente": "Kahlúa" },
+        { "dose": "10ml", "ingrediente": "Sciroppo di zucchero" },
+        { "dose": "1 ristretto", "ingrediente": "Espresso" }
+      ],
+      "prezzo": 10.00,
+      "valuta": "EUR",
+      "immagine": "../images/espressoMartini.jpg",
+      "recensione": { "voto": 4.9, "commento": "Schiuma perfetta, gusto intenso." },
+      "alcolico": true
+    },
+    {
+      "id": 13,
+      "nome": "Bloody Mary",
+      "descrizione": "Il cocktail 'che nutre'. Sapido, speziato e a base di pomodoro.",
+      "categoria": "Long Drink",
+      "ingredienti": ["Vodka", "Succo di pomodoro", "Succo di limone", "Worcestershire", "Tabasco", "Sale", "Pepe"],
+      "ricetta": [
+        { "dose": "45ml", "ingrediente": "Vodka" },
+        { "dose": "90ml", "ingrediente": "Succo di pomodoro" },
+        { "dose": "15ml", "ingrediente": "Succo di limone" },
+        { "dose": "q.b.", "ingrediente": "Worcestershire" },
+        { "dose": "q.b.", "ingrediente": "Tabasco" },
+        { "dose": "pizzico", "ingrediente": "Sale" },
+        { "dose": "pizzico", "ingrediente": "Pepe" }
+      ],
+      "prezzo": 9.00,
+      "valuta": "EUR",
+      "immagine": "../images/bloodyMary.jpg",
+      "recensione": { "voto": 4.0, "commento": "Deve piacere il genere, ma fatto bene." },
+      "alcolico": true
+    },
+    {
+      "id": 14,
+      "nome": "Whisky Sour",
+      "descrizione": "Morbido e setoso grazie all'albume d'uovo (o acquafaba).",
+      "categoria": "Pre-Dinner",
+      "ingredienti": ["Bourbon", "Succo di limone", "Sciroppo di zucchero", "Albume d'uovo"],
+      "ricetta": [
+        { "dose": "45ml", "ingrediente": "Bourbon" },
+        { "dose": "30ml", "ingrediente": "Succo di limone" },
+        { "dose": "15ml", "ingrediente": "Sciroppo di zucchero" },
+        { "dose": "q.b.", "ingrediente": "Albume d'uovo" }
+      ],
+      "prezzo": 10.50,
+      "valuta": "EUR",
+      "immagine": "../images/whiskySour.jpg",
+      "recensione": { "voto": 4.7, "commento": "Texture incredibile." },
+      "alcolico": true
+    },
+    {
+      "id": 15,
+      "nome": "Piña Colada",
+      "descrizione": "Dolce, cremoso e tropicale. Il sapore delle vacanze.",
+      "categoria": "Long Drink",
+      "ingredienti": ["Rum Bianco", "Latte di cocco", "Succo di ananas", "Ghiaccio"],
+      "ricetta": [
+        { "dose": "50ml", "ingrediente": "Rum Bianco" },
+        { "dose": "30ml", "ingrediente": "Latte di cocco" },
+        { "dose": "50ml", "ingrediente": "Succo di ananas" },
+        { "dose": "q.b.", "ingrediente": "Ghiaccio" }
+      ],
+      "prezzo": 11.00,
+      "valuta": "EUR",
+      "immagine": "../images/pinaColada.jpg",
+      "recensione": { "voto": 4.4, "commento": "Forse un po' troppo dolce per i miei gusti." },
+      "alcolico": true
+    },
+    {
+      "id": 16,
+      "nome": "Long Island Iced Tea",
+      "descrizione": "Famoso per il suo alto contenuto alcolico, nonostante il sapore simile al tè freddo.",
+      "categoria": "Long Drink",
+      "ingredienti": ["Vodka", "Rum", "Gin", "Tequila", "Triple Sec", "Cola", "Limone"],
+      "ricetta": [
+        { "dose": "15ml", "ingrediente": "Vodka" },
+        { "dose": "15ml", "ingrediente": "Rum" },
+        { "dose": "15ml", "ingrediente": "Gin" },
+        { "dose": "15ml", "ingrediente": "Tequila" },
+        { "dose": "15ml", "ingrediente": "Triple Sec" },
+        { "dose": "top", "ingrediente": "Cola" },
+        { "dose": "q.b.", "ingrediente": "Limone" }
+      ],
+      "prezzo": 14.00,
+      "valuta": "EUR",
+      "immagine": "../images/longIsland.jpg",
+      "recensione": { "voto": 4.1, "commento": "Molto forte, attenzione!" },
+      "alcolico": true
+    },
+    {
+      "id": 17,
+      "nome": "Caipirinha",
+      "descrizione": "Il cocktail nazionale del Brasile, rustico e potente.",
+      "categoria": "Pre-Dinner",
+      "ingredienti": ["Cachaça", "Lime", "Zucchero di canna"],
+      "ricetta": [
+        { "dose": "60ml", "ingrediente": "Cachaça" },
+        { "dose": "1 a pezzi", "ingrediente": "Lime" },
+        { "dose": "2 cucchiaini", "ingrediente": "Zucchero di canna" }
+      ],
+      "prezzo": 9.00,
+      "valuta": "EUR",
+      "immagine": "../images/caipirinha.jpg",
+      "recensione": { "voto": 4.5, "commento": "Semplice ma efficace." },
+      "alcolico": true
+    },
+    {
+      "id": 18,
+      "nome": "Virgin Mojito",
+      "descrizione": "Tutta la freschezza della menta e del lime, senza alcol.",
+      "categoria": "Analcolico",
+      "ingredienti": ["Soda", "Lime", "Zucchero di canna", "Menta", "Ghiaccio tritato"],
+      "ricetta": [
+        { "dose": "top", "ingrediente": "Soda" },
+        { "dose": "metà", "ingrediente": "Lime" },
+        { "dose": "2 cucchiaini", "ingrediente": "Zucchero di canna" },
+        { "dose": "q.b.", "ingrediente": "Menta" },
+        { "dose": "q.b.", "ingrediente": "Ghiaccio tritato" }
+      ],
+      "prezzo": 7.00,
+      "valuta": "EUR",
+      "immagine": "../images/virginMojito.jpg",
+      "recensione": { "voto": 4.3, "commento": "Dissetante, ottima alternativa." },
+      "alcolico": false
+    },
+    {
+      "id": 19,
+      "nome": "Shirley Temple",
+      "descrizione": "Il mocktail storico per eccellenza, dolce e frizzante.",
+      "categoria": "Analcolico",
+      "ingredienti": ["Ginger Ale", "Granatina", "Ciliegia al maraschino"],
+      "ricetta": [
+        { "dose": "q.b.", "ingrediente": "Ginger Ale" },
+        { "dose": "splash", "ingrediente": "Granatina" },
+        { "dose": "1", "ingrediente": "Ciliegia al maraschino" }
+      ],
+      "prezzo": 6.00,
+      "valuta": "EUR",
+      "immagine": "../images/shirleyTemple.jpg",
+      "recensione": { "voto": 4.0, "commento": "Molto dolce, piace ai bambini." },
+      "alcolico": false
+    },
+    {
+      "id": 20,
+      "nome": "Bellini",
+      "descrizione": "Un classico veneziano, delicato e profumato alla pesca.",
+      "categoria": "Pre-Dinner",
+      "ingredienti": ["Prosecco", "Polpa di pesca bianca"],
+      "ricetta": [
+        { "dose": "100ml", "ingrediente": "Prosecco" },
+        { "dose": "50ml", "ingrediente": "Polpa di pesca bianca" }
+      ],
+      "prezzo": 8.50,
+      "valuta": "EUR",
+      "immagine": "../images/bellini.jpg",
+      "recensione": { "voto": 4.6, "commento": "Delicato, ottimo per il brunch." },
+      "alcolico": true
+    },
+    {
+      "id": 21,
+      "nome": "Old Cuban",
+      "descrizione": "Un 'Mojito' vestito da sera: elegante mix di rum invecchiato, menta e bollicine.",
+      "categoria": "Pre-Dinner",
+      "ingredienti": ["Rum invecchiato", "Succo di lime", "Sciroppo di zucchero", "Angostura", "Menta", "Champagne"],
+      "ricetta": [
+        { "dose": "45ml", "ingrediente": "Rum invecchiato" },
+        { "dose": "20ml", "ingrediente": "Succo di lime" },
+        { "dose": "30ml", "ingrediente": "Sciroppo di zucchero" },
+        { "dose": "2 gocce", "ingrediente": "Angostura" },
+        { "dose": "q.b.", "ingrediente": "Menta" },
+        { "dose": "top", "ingrediente": "Champagne" }
+      ],
+      "prezzo": 14.00,
+      "valuta": "EUR",
+      "immagine": "../images/OldCuban.jpg",
+      "recensione": { "voto": 4.9, "commento": "Raffinato e complesso, per intenditori." },
+      "alcolico": true
+    },
+    {
+      "id": 22,
+      "nome": "Mauresque",
+      "descrizione": "Aperitivo tipico del sud della Francia, unisce il gusto dell'anice alla dolcezza delle mandorle.",
+      "categoria": "Pre-Dinner",
+      "ingredienti": ["Pastis", "Sciroppo di orzata", "Acqua ghiacciata"],
+      "ricetta": [
+        { "dose": "45ml", "ingrediente": "Pastis" },
+        { "dose": "15ml", "ingrediente": "Sciroppo di orzata" },
+        { "dose": "q.b.", "ingrediente": "Acqua ghiacciata" }
+      ],
+      "prezzo": 7.50,
+      "valuta": "EUR",
+      "immagine": "../images/Mauresque.jpg",
+      "recensione": { "voto": 4.4, "commento": "Particolare, ottimo nelle giornate calde." },
+      "alcolico": true
+    },
+    {
+      "id": 23,
+      "nome": "Planter's Punch",
+      "descrizione": "Un pilastro della mixology Tiki. Fruttato, speziato e con una buona dose di rum.",
+      "categoria": "Long Drink",
+      "ingredienti": ["Rum scuro", "Succo d'arancia", "Succo d'ananas", "Succo di limone", "Granatina", "Angostura Bitters"],
+      "ricetta": [
+        { "dose": "45ml", "ingrediente": "Rum scuro" },
+        { "dose": "35ml", "ingrediente": "Succo d'arancia" },
+        { "dose": "35ml", "ingrediente": "Succo d'ananas" },
+        { "dose": "20ml", "ingrediente": "Succo di limone" },
+        { "dose": "10ml", "ingrediente": "Granatina" },
+        { "dose": "splash", "ingrediente": "Angostura Bitters" }
+      ],
+      "prezzo": 12.50,
+      "valuta": "EUR",
+      "immagine": "../images/PlantersPunch.jpg",
+      "recensione": { "voto": 4.7, "commento": "Una bomba tropicale, molto dissetante." },
+      "alcolico": true
+    }
+  ]
+}
